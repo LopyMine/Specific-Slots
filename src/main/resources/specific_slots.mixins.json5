@@ -1,0 +1,33 @@
+{
+	"required": true,
+	"package": "net.lopymine.specificslots.mixin",
+	"refmap": "${mod_id}.refmap.json",
+	"compatibilityLevel": "JAVA_${java}",
+	"mixins": [],
+	"client": [
+		"AbstractContainerScreenAccessor",
+		//? if >=26.4 {
+		/*"SlotWidgetMixin",
+		"SlotTooltipProviderMixin",
+		*///?} else {
+		"AbstractContainerScreenMixin",
+		//?}
+		"ClientPacketListenerMixin",
+		"ContainerKeysMixin",
+		"CreativeModeInventoryScreenMixin",
+		"CreativeSlotWrapperAccessor",
+		//? if >=1.21.6 {
+		"GuiItemRenderStateMixin",
+		"GuiRendererMixin",
+		//?} else {
+		/*"ItemStackMixin",
+		*///?}
+		"HudMixin",
+		"MinecraftMixin",
+		"MultiPlayerGameModeMixin",
+		"SlotDragMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

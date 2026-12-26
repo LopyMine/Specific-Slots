@@ -1,1 +1,1 @@
-Example Changelog
+- The mod was rewritten from scratch, see new readme 
